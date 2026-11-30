@@ -257,7 +257,7 @@ plugins:
       position: afterBody
       priority: 50
       display: all
-  - source: github:quartz-community/canvas-page
+  - source: github:quartz-community/canvas-page#v1.0.4
     enabled: true
     options:
       enableInteraction: true
